@@ -1,0 +1,259 @@
+/* MySQL Docs Dark Theme - Aggressive Selectors */
+
+/* Base styling - target everything */
+html, body, * {
+    background-color: #1a1a1a !important;
+    color: #e0e0e0 !important;
+}
+
+body {
+    background: #1a1a1a !important;
+}
+
+header {
+    background: #1a1a1a !important;
+}
+
+/* Override any inline styles */
+[style*="background-color"],
+[style*="background"],
+[bgcolor] {
+    background-color: #1a1a1a !important;
+}
+
+[style*="color"] {
+    color: #e0e0e0 !important;
+}
+
+/* Main content areas */
+#main,
+.doc-content,
+.content,
+.main-content {
+    background-color: #1a1a1a !important;
+    color: #e0e0e0 !important;
+}
+
+/* Headers */
+h1, h2, h3, h4, h5, h6 {
+    color: #ffffff !important;
+    border-bottom-color: #444444 !important;
+}
+
+/* Navigation */
+.section-menu,
+.navigation-links,
+.nav,
+nav {
+    border-color: #444444 !important;
+}
+
+/* Navigation links */
+.section-menu a,
+.navigation-links a,
+nav a {
+    color: #b8b8b8 !important;
+}
+
+.section-menu a:hover,
+.navigation-links a:hover,
+nav a:hover {
+    color: #ffffff !important;
+    background-color: #404040 !important;
+}
+
+/* Links - more aggressive */
+a, a:link {
+    color: #66b3ff !important;
+    background-color: transparent !important;
+}
+
+a:visited {
+    color: #9999ff !important;
+    background-color: transparent !important;
+}
+
+a:hover, a:focus {
+    color: #80c7ff !important;
+    background-color: rgba(102, 179, 255, 0.1) !important;
+}
+
+/* MySQL specific elements */
+div, span, p, li, ul, ol {
+    background-color: transparent !important;
+}
+
+/* Target potential containers */
+.container, .content, .main, .wrapper, .page {
+    background-color: #1a1a1a !important;
+    color: #e0e0e0 !important;
+}
+
+/* Target any white backgrounds specifically */
+[style*="background: white"],
+[style*="background-color: white"],
+[style*="background: #fff"],
+[style*="background-color: #fff"],
+[style*="background: #ffffff"],
+[style*="background-color: #ffffff"] {
+    background-color: #1a1a1a !important;
+}
+
+/* Code blocks and syntax highlighting */
+pre,
+code {
+    background-color: #2d2d2d !important;
+    color: #f8f8f2 !important;
+    border: 1px solid #444444 !important;
+}
+
+pre {
+    padding: 10px !important;
+    border-radius: 4px !important;
+}
+
+code {
+    padding: 2px 4px !important;
+    border-radius: 2px !important;
+}
+
+/* Tables */
+table {
+    background-color: #2d2d2d !important;
+    border-color: #444444 !important;
+}
+
+th {
+    background-color: #404040 !important;
+    color: #ffffff !important;
+    border-color: #444444 !important;
+}
+
+td {
+    background-color: #2d2d2d !important;
+    color: #e0e0e0 !important;
+    border-color: #444444 !important;
+}
+
+tr:nth-child(even) td {
+    background-color: #353535 !important;
+}
+
+/* Sidebar and menu sections */
+.sidebar,
+.menu,
+.toc {
+    background-color: #2d2d2d !important;
+    border-color: #444444 !important;
+}
+
+/* Buttons */
+button,
+.button,
+input[type="submit"] {
+    background-color: #404040 !important;
+    color: #e0e0e0 !important;
+    border-color: #666666 !important;
+}
+
+button:hover,
+.button:hover,
+input[type="submit"]:hover {
+    background-color: #505050 !important;
+}
+
+/* Form elements */
+input,
+textarea,
+select {
+    background-color: #2d2d2d !important;
+    color: #e0e0e0 !important;
+    border-color: #666666 !important;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: #66b3ff !important;
+    outline-color: #66b3ff !important;
+}
+
+/* Blockquotes and callouts */
+blockquote {
+    background-color: #2d2d2d !important;
+    border-left-color: #66b3ff !important;
+    color: #e0e0e0 !important;
+}
+
+/* Dividers */
+hr {
+    border-color: #444444 !important;
+}
+
+/* Search boxes */
+.search,
+.search-box,
+input[type="search"] {
+    background-color: #2d2d2d !important;
+    color: #e0e0e0 !important;
+    border-color: #666666 !important;
+}
+
+/* Breadcrumbs */
+.breadcrumb,
+.breadcrumbs {
+    background-color: #2d2d2d !important;
+    color: #b8b8b8 !important;
+}
+
+.breadcrumb a,
+.breadcrumbs a {
+    color: #66b3ff !important;
+}
+
+/* Footer */
+footer {
+    background-color: #1a1a1a !important;
+    color: #b8b8b8 !important;
+    border-color: #444444 !important;
+}
+
+/* Specific MySQL doc elements */
+.note,
+.warning,
+.tip {
+    background-color: #2d2d2d !important;
+    border-color: #666666 !important;
+    color: #e0e0e0 !important;
+}
+
+.note {
+    border-left-color: #66b3ff !important;
+}
+
+.warning {
+    border-left-color: #ff6b6b !important;
+}
+
+.tip {
+    border-left-color: #4ecdc4 !important;
+}
+
+/* MySQL brand colors adaptation */
+.mysql-orange {
+    color: #ff8c42 !important;
+}
+
+/* Ensure readability for any missed elements */
+* {
+    color: inherit !important;
+}
+
+/* Override any inline styles that might interfere */
+[style*="color"] {
+    color: #e0e0e0 !important;
+}
+
+[style*="background"] {
+    background-color: #1a1a1a !important;
+}

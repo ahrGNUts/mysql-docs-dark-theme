@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <style>
+    .icon-fill {
+      fill: #000000;
+    }
+    .icon-accent {
+      fill: #ff8c42;
+    }
+    .icon-secondary {
+      fill: #666666;
+    }
+    @media (prefers-color-scheme: dark) {
+      .icon-fill {
+        fill: #ffffff;
+      }
+      .icon-accent {
+        fill: #66b3ff;
+      }
+      .icon-secondary {
+        fill: #cccccc;
+      }
+    }
+  </style>
+  
+  <!-- Main database container -->
+  <rect x="20" y="20" width="88" height="88" rx="8" class="icon-fill"/>
+  
+  <!-- Database rows -->
+  <rect x="28" y="32" width="72" height="4" fill="#ffffff" opacity="0.9"/>
+  <rect x="28" y="40" width="72" height="4" fill="#ffffff" opacity="0.9"/>
+  <rect x="28" y="48" width="72" height="4" fill="#ffffff" opacity="0.9"/>
+  <rect x="28" y="56" width="72" height="4" fill="#ffffff" opacity="0.9"/>
+  <rect x="28" y="64" width="72" height="4" fill="#ffffff" opacity="0.9"/>
+  <rect x="28" y="72" width="72" height="4" fill="#ffffff" opacity="0.9"/>
+  <rect x="28" y="80" width="72" height="4" fill="#ffffff" opacity="0.9"/>
+  <rect x="28" y="88" width="72" height="4" fill="#ffffff" opacity="0.9"/>
+  <rect x="28" y="96" width="72" height="4" fill="#ffffff" opacity="0.9"/>
+  
+  <!-- MySQL dolphin-inspired design element -->
+  <path d="M35 25 Q50 15 70 25 Q85 20 95 30" stroke-width="3" stroke="#ffffff" fill="none" opacity="0.6"/>
+  
+  <!-- Dark theme moon/sun indicator -->
+  <circle cx="100" cy="28" r="12" class="icon-accent"/>
+  <circle cx="100" cy="28" r="6" fill="#1a1a1a"/>
+  
+  <!-- Smaller accent elements -->
+  <circle cx="32" cy="28" r="2" class="icon-secondary"/>
+  <circle cx="96" cy="100" r="2" class="icon-secondary"/>
+  
+  <!-- MySQL-style connector lines -->
+  <line x1="28" y1="36" x2="100" y2="36" stroke="#ffffff" stroke-width="1" opacity="0.3"/>
+  <line x1="28" y1="52" x2="100" y2="52" stroke="#ffffff" stroke-width="1" opacity="0.3"/>
+  <line x1="28" y1="68" x2="100" y2="68" stroke="#ffffff" stroke-width="1" opacity="0.3"/>
+  <line x1="28" y1="84" x2="100" y2="84" stroke="#ffffff" stroke-width="1" opacity="0.3"/>
+</svg>

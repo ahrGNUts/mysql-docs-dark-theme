@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "MySQL Docs Dark Theme",
+  "version": "1.0",
+  "description": "Applies a dark theme to MySQL documentation pages to protect your eyes",
+  "permissions": [
+    "activeTab"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://dev.mysql.com/doc/*"],
+      "css": ["dark-theme.css"],
+      "js": ["content-script.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "16": "icons/icon16.svg",
+    "48": "icons/icon48.svg",
+    "128": "icons/icon128.svg"
+  },
+  "action": {
+    "default_icon": {
+      "16": "icons/icon16.svg",
+      "48": "icons/icon48.svg",
+      "128": "icons/icon128.svg"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}

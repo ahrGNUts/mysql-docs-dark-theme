@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <style>
+    .icon-fill {
+      fill: #000000;
+    }
+    .icon-accent {
+      fill: #ff8c42;
+    }
+    @media (prefers-color-scheme: dark) {
+      .icon-fill {
+        fill: #ffffff;
+      }
+      .icon-accent {
+        fill: #66b3ff;
+      }
+    }
+  </style>
+  <!-- Database/server icon -->
+  <rect x="8" y="8" width="32" height="32" rx="4" class="icon-fill"/>
+  <rect x="12" y="14" width="24" height="2" fill="#ffffff" opacity="0.9"/>
+  <rect x="12" y="18" width="24" height="2" fill="#ffffff" opacity="0.9"/>
+  <rect x="12" y="22" width="24" height="2" fill="#ffffff" opacity="0.9"/>
+  <rect x="12" y="26" width="24" height="2" fill="#ffffff" opacity="0.9"/>
+  <rect x="12" y="30" width="24" height="2" fill="#ffffff" opacity="0.9"/>
+  <rect x="12" y="34" width="24" height="2" fill="#ffffff" opacity="0.9"/>
+  
+  <!-- MySQL dolphin-inspired curve -->
+  <path d="M16 10 Q20 6 28 10" stroke-width="2" stroke="#ffffff" fill="none" opacity="0.7"/>
+  
+  <!-- Dark theme indicator -->
+  <circle cx="38" cy="10" r="4" class="icon-accent"/>
+  <circle cx="38" cy="10" r="2" fill="#000000"/>
+</svg>
